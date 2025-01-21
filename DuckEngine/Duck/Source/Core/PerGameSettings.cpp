@@ -8,6 +8,7 @@ PerGameSettings::PerGameSettings() {
 	wcscpy_s(inst->m_GameName, L"undefined");
 	wcscpy_s(inst->m_ShortName, L"undefined");
 	wcscpy_s(inst->m_BootTime, Time::GetDateTimeString(TRUE).c_str());
+	wcscpy_s(inst->m_SplashURL, L"..\\Duck\\Content\\Images\\DuckSplash.bmp");
 }
 
 PerGameSettings::~PerGameSettings() {

@@ -1,27 +1,33 @@
 #pragma once
 
-#define ENTRYAPP(x) IApplication* EntryApplication() { return new x; }
+#define ENTRYAPP(x) Win32::IApplication* EntryApplication() { return new x; }
 
-class DUCK_API IApplication {
+namespace Win32 {
 
-	// Application
+	class DUCK_API IApplication {
 
-public:
-	// Constructor
-	IApplication();
+		// Application
 
-	// Deconstructor
-	virtual ~IApplication() {};
+	public:
+		// Constructor
+		IApplication();
 
-public:
-	// Setup pergame settings
-	virtual VOID SetupPerGameSettings() = 0;
+		// Deconstructor
+		virtual ~IApplication() {};
 
-	// Initialize Application
-	virtual VOID Initialize() = 0;
+	public:
+		// Setup pergame settings
+		virtual VOID SetupPerGameSettings() = 0;
 
-	// Game Loop
-	virtual VOID Update() = 0;
-};
+		// Initialize Application
+		virtual VOID PreInitialize() = 0;
 
-IApplication* EntryApplication();
+		// Initialize Application
+		virtual VOID Initialize() = 0;
+
+		// Game Loop
+		virtual VOID Update() = 0;
+	};
+
+	IApplication* EntryApplication();
+}

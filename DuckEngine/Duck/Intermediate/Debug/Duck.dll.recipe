@@ -2,7 +2,7 @@
 <Project>
   <ProjectOutputs>
     <ProjectOutput>
-      <FullPath>C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Build\Duck\Debug\Duck.dll</FullPath>
+      <FullPath>C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Build\Debug\Duck.dll</FullPath>
     </ProjectOutput>
   </ProjectOutputs>
   <ContentFiles />

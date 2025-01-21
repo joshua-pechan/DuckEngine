@@ -1,5 +1,16 @@
+C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Source\Common\CmdLineArgs.cpp;C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Intermediate\Debug\CmdLineArgs.obj
 C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Source\Common\Logger.cpp;C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Intermediate\Debug\Logger.obj
 C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Source\Common\Time.cpp;C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Intermediate\Debug\Time.obj
+C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Source\Core\Core.cpp;C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Intermediate\Debug\Core.obj
+C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Source\Core\CoreDefinitions.cpp;C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Intermediate\Debug\CoreDefinitions.obj
+C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Source\Core\CoreMinimal.cpp;C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Intermediate\Debug\CoreMinimal.obj
 C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Source\Core\PerGameSettings.cpp;C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Intermediate\Debug\PerGameSettings.obj
 C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Source\Duck.cpp;C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Intermediate\Debug\Duck.obj
+C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Source\Engine\OEngine.cpp;C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Intermediate\Debug\OEngine.obj
+C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Source\Engine\Simulation.cpp;C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Intermediate\Debug\Simulation.obj
+C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Source\Engine\SplashScreen.cpp;C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Intermediate\Debug\SplashScreen.obj
 C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Source\Platform\WIN32\IApplication.cpp;C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Intermediate\Debug\IApplication.obj
+C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Source\Platform\Win32\SubObject.cpp;C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Intermediate\Debug\SubObject.obj
+C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Source\Platform\Win32\Win32Utils.cpp;C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Intermediate\Debug\Win32Utils.obj
+C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Source\Platform\Win32\Window.cpp;C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Intermediate\Debug\Window.obj
+C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Source\Platform\Win32\w32Caption.cpp;C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Duck\Intermediate\Debug\w32Caption.obj

@@ -1,20 +1,10 @@
 #pragma once
 
 #ifdef WIN32
-
 #include <Windows.h>
-
 #endif
 
-#ifdef BUILD_DLL
-#define DUCK_API __declspec(dllexport)
-#else
-#define DUCK_API __declspec(dllimport)
-#endif
+#include <string>
+#include <list>
 
-#define MAX_NAME_STRING 256
-#define HInstance() GetModuleHandle(NULL)
-
-#include "Common/Logger.h"
-#include "Common/Time.h"
-#include "Core/PerGameSettings.h"
+#include "Core/Core.h"

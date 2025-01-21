@@ -2,10 +2,10 @@
 <Project>
   <ProjectOutputs>
     <ProjectOutput>
-      <FullPath>C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Build\Duck\Debug\Duck.dll</FullPath>
+      <FullPath>C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Build\Debug\Duck.dll</FullPath>
     </ProjectOutput>
     <ProjectOutput>
-      <FullPath>C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Build\BlankProject\Debug\BlankProject.exe</FullPath>
+      <FullPath>C:\Users\joshp\OneDrive\Programming\C++\DuckEngine\DuckEngine\Build\Debug\BlankProject.exe</FullPath>
     </ProjectOutput>
   </ProjectOutputs>
   <ContentFiles />
